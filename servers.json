@@ -114,6 +114,11 @@
 			"name": "PvPHQ",
 			"ip": "pvphq.com",
 			"type": "PC"
+	},
+	{
+		"name": "Sculk SMP",
+		"ip": "sculksmp.xyz",
+		"type": "PC"
 	}
 
 ]

@@ -1,119 +1,123 @@
-[
-	{
-			"name": "Vanilla+",
-			"ip": "play.vanillaplus.net",
-			"type": "PC"
-	},
-	{
-			"name": "FireVanilla",
-			"ip": "firevanilla.net",
-			"type": "PC"
-	},
-	{
-			"name": "DonutSMP",
-			"ip": "donutsmp.net",
-			"type": "PC"
-	},
-	{
-			"name": "JackpotMC",
-			"ip": "play.jackpotmc.com",
-			"type": "PC"
-	},
-	{
-			"name": "KingSMP",
-			"ip": "kingsmp.net",
-			"type": "PC"
-	},
-	{
-			"name": "EuropeMC",
-			"ip": "europemc.gg",
-			"type": "PC"
-	},
-	{
-		"name": "WildwoodSMP",
-		"ip": "play.wildwoodsmp.com",
-		"type": "PC",
-		"maxPlayerCount": 1000
-	},
-	{
-			"name": "PvPHub",
-			"ip": "pvphub.me",
-			"type": "PC"
-	},
-	{
-			"name": "FreshSMP",
-			"ip": "play.freshsmp.fun",
-			"type": "PC"
-	},
-	{
-			"name": "Toxiss",
-			"ip": "toxiss.net",
-			"type": "PC"
-	},
-	{
-			"name": "Vanilla Realms",
-			"ip": "play.vanillarealms.com",
-			"type": "PC"
-	},
-	{
-			"name": "BreezeVanilla",
-			"ip": "breezevanilla.eu",
-			"type": "PC"
-	},
-	{
-			"name": "Stray",
-			"ip": "stray.gg",
-			"type": "PC"
-	},
-	{
-			"name": "CrystalChaos",
-			"ip": "crystalchaos.net",
-			"type": "PC"
-	},
-	{
-			"name": "PvPLegacy",
-			"ip": "pvplegacy.com",
-			"type": "PC"
-	},
-	{
-			"name": "MCPvP",
-			"ip": "mcpvp.club",
-			"type": "PC"
-	},
-	{
-			"name": "MCPvP.com (Dream)",
-			"ip": "mcpvp.com",
-			"type": "PC"
-	},
-	{
-			"name": "CPvP",
-			"ip": "cpvp.gg",
-			"type": "PC"
-	},
-	{
-			"name": "FTS",
-			"ip": "fighttosurvive.net",
-			"type": "PC"
-	},
-	{
-			"name": "CentralVanilla",
-			"ip": "centralvanilla.net",
-			"type": "PC"
-	},
-	{
-			"name": "ApolloCPvP",
-			"ip": "apollocpvp.org",
-			"type": "PC"
-	},
-	{
-			"name": "ShoreSMP",
-			"ip": "shoresmp.net",
-			"type": "PC"
-	},
-	{
-			"name": "PvPHQ",
-			"ip": "pvphq.com",
-			"type": "PC"
-	}
-
+﻿[
+    {
+        "name":  "Vanilla+",
+        "ip":  "play.vanillaplus.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "FireVanilla",
+        "ip":  "firevanilla.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "DonutSMP",
+        "ip":  "donutsmp.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "JackpotMC",
+        "ip":  "play.jackpotmc.com",
+        "type":  "PC"
+    },
+    {
+        "name":  "KingSMP",
+        "ip":  "kingsmp.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "EuropeMC",
+        "ip":  "europemc.gg",
+        "type":  "PC"
+    },
+    {
+        "name":  "WildwoodSMP",
+        "ip":  "play.wildwoodsmp.com",
+        "type":  "PC",
+        "maxPlayerCount":  1000
+    },
+    {
+        "name":  "PvPHub",
+        "ip":  "pvphub.me",
+        "type":  "PC"
+    },
+    {
+        "name":  "FreshSMP",
+        "ip":  "play.freshsmp.fun",
+        "type":  "PC"
+    },
+    {
+        "name":  "Toxiss",
+        "ip":  "toxiss.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "Vanilla Realms",
+        "ip":  "play.vanillarealms.com",
+        "type":  "PC"
+    },
+    {
+        "name":  "BreezeVanilla",
+        "ip":  "breezevanilla.eu",
+        "type":  "PC"
+    },
+    {
+        "name":  "Stray",
+        "ip":  "stray.gg",
+        "type":  "PC"
+    },
+    {
+        "name":  "CrystalChaos",
+        "ip":  "crystalchaos.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "PvPLegacy",
+        "ip":  "pvplegacy.com",
+        "type":  "PC"
+    },
+    {
+        "name":  "MCPvP",
+        "ip":  "mcpvp.club",
+        "type":  "PC"
+    },
+    {
+        "name":  "MCPvP.com (Dream)",
+        "ip":  "mcpvp.com",
+        "type":  "PC"
+    },
+    {
+        "name":  "CPvP",
+        "ip":  "cpvp.gg",
+        "type":  "PC"
+    },
+    {
+        "name":  "FTS",
+        "ip":  "fighttosurvive.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "CentralVanilla",
+        "ip":  "centralvanilla.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "ApolloCPvP",
+        "ip":  "apollocpvp.org",
+        "type":  "PC"
+    },
+    {
+        "name":  "ShoreSMP",
+        "ip":  "shoresmp.net",
+        "type":  "PC"
+    },
+    {
+        "name":  "PvPHQ",
+        "ip":  "pvphq.com",
+        "type":  "PC"
+    },
+    {
+        "name":  "Sculk SMP",
+        "ip":  "sculksmp.xyz",
+        "type":  "PC"
+    }
 ]

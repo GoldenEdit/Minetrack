@@ -119,6 +119,76 @@
 		"name": "Sculk SMP",
 		"ip": "sculksmp.xyz",
 		"type": "PC"
+	},
+	{
+		"name": "Gamster",
+		"ip": "mc.gamster.org",
+		"type": "PC"
+	},
+	{
+		"name": "Ratonii",
+		"ip": "mc.ratonii.ro",
+		"type": "PC"
+	},
+	{
+		"name": "BalkanLand",
+		"ip": "play.balkanland.org",
+		"type": "PC"
+	},
+	{
+		"name": "MC-1st",
+		"ip": "mc-1st.ro",
+		"type": "PC"
+	},
+	{
+		"name": "HoneySMP",
+		"ip": "honeysmp.ro",
+		"type": "PC"
+	},
+	{
+		"name": "ZaSMP",
+		"ip": "zasmp.net",
+		"type": "PC"
+	},
+	{
+		"name": "FrostSMP",
+		"ip": "play.frostsmp.net",
+		"type": "PC"
+	},
+	{
+		"name": "PolarisMC",
+		"ip": "polarismc.org",
+		"type": "PC"
+	},
+	{
+		"name": "UnstableWars",
+		"ip": "play.unstablewars.net",
+		"type": "PC"
+	},
+	{
+		"name": "Guster",
+		"ip": "guster.ro",
+		"type": "PC"
+	},
+	{
+		"name": "Hypixel",
+		"ip": "hypixel.net",
+		"type": "PC"
+	},
+	{
+		"name": "ConcordMC",
+		"ip": "play.concordmc.net",
+		"type": "PC"
+	},
+	{
+		"name": "VoxCraft",
+		"ip": "voxcraft.us",
+		"type": "PC"
+	},
+	{
+		"name": "CheeseSMP",
+		"ip": "cheesesmp.top",
+		"type": "PC"
 	}
 
 ]
